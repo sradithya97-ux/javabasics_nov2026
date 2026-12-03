@@ -1,0 +1,21 @@
+
+g	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(‘ÈŞ­şÿÿÿÿ
+0
+java:S1220""Move this file to a named package.
+S	java:S106"9Replace this use of System.out or System.err by a logger.(Ğİˆüÿÿÿÿ
+N	java:S106"9Replace this use of System.out or System.err by a logger.(“éø
+S	java:S106"9Replace this use of System.out or System.err by a logger.(â‹ùíıÿÿÿÿ
+S	java:S106"9Replace this use of System.out or System.err by a logger.(Œşÿÿÿÿ
+N	java:S106"9Replace this use of System.out or System.err by a logger.(ğåçÖ
+M	java:S106"9Replace this use of System.out or System.err by a logger.(ÁŸ.
+Q	java:S125"<This block of commented-out lines of code should be removed.(ü¬ÿ
+M	java:S106-"9Replace this use of System.out or System.err by a logger.(ò¯÷e
+S	java:S106/"9Replace this use of System.out or System.err by a logger.(ïğ××úÿÿÿÿ
+S	java:S1066"9Replace this use of System.out or System.err by a logger.(ØÒº…üÿÿÿÿ
+S	java:S1069"9Replace this use of System.out or System.err by a logger.(Áªªóøÿÿÿÿ
+S	java:S106<"9Replace this use of System.out or System.err by a logger.(²¿éşÿÿÿÿ
+Z	java:S106?"9Replace this use of System.out or System.err by a logger.(Â Úúÿÿÿÿ8Ì…£4
+U	java:S106B"9Replace this use of System.out or System.err by a logger.(é‡ß8Ì…£4
+Z	java:S106E"9Replace this use of System.out or System.err by a logger.(ğª€Üùÿÿÿÿ8Ì…£4
+U	java:S106H"9Replace this use of System.out or System.err by a logger.(“ ì8Î…£4
+Z	java:S106K"9Replace this use of System.out or System.err by a logger.(­ãÒ³şÿÿÿÿ8Î…£4

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3d697f46-447d-47cb-b966-c6b7a873082d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/AbstractMethods_examples.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ArrayList_Examples.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Arrays.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Conditional_statements.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Encapsulation_examples.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Exception_Handling.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ForEach_Domo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Inheritance_examples.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Interface_Example.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Iterator_example.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Looping_Statements.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Map_examples.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/MethodOverloading.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/MethodOverriding_example.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Methods_examples.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Opearators.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Return_statements.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Stream_methods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/StringMethods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Ternary_Operator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Typecasting_example.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/VariableDatatypes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/WrapperClass.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="3MrB2jaPjKfqqst3JqYjW20tbhu" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Application.Stream_methods">
+    <configuration name="Exception_Handling" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Exception_Handling" />
+      <module name="java_practice1" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ForEach_Domo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ForEach_Domo" />
+      <module name="java_practice1" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Stream_methods" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Stream_methods" />
+      <module name="java_practice1" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Typecasting_example" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Typecasting_example" />
+      <module name="java_practice1" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="WrapperClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="WrapperClass" />
+      <module name="java_practice1" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Stream_methods" />
+        <item itemvalue="Application.ForEach_Domo" />
+        <item itemvalue="Application.Typecasting_example" />
+        <item itemvalue="Application.WrapperClass" />
+        <item itemvalue="Application.Exception_Handling" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3d697f46-447d-47cb-b966-c6b7a873082d" name="Changes" comment="" />
+      <created>1796098608458</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796098608458</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
